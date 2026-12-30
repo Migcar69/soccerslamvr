@@ -13,6 +13,10 @@ stereoscopic 3D.
 > A fan project, not affiliated with or endorsed by SEGA, Black Box Games or Nintendo. All trademarks belong to their owners.
 > **The game is not included**, in whole or in part: you need your own copy.
 
+☕ **Enjoying this mod?** If you'd like to say thanks, you can buy me a coffee on [Ko-fi](https://ko-fi.com/migcar69). Every coffee keeps the next game coming to VR. Thank you!
+
+🥽 **Looking for more VR mods like this one?** [UnflatVR](https://unflatvr.com/) is a great site that collects VR mods for flat games (PCVR, Quest and more), all in one place.
+
 ## What you need
 
 - **Your own disc image of Sega Soccer Slam, European release (`GSSP8P`)**, as `.iso`, `.gcm` or `.ciso`. Other releases do
